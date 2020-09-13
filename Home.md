@@ -18,3 +18,19 @@ Machine learning models are expected to get better at prediction when supplied w
 
 ## Machine Learning Model
 The following diagram represents a Machine Learning Model −
+
+![ML Model](https://github.com/vasusridharan/IEEE/blob/Pictures/ML_Model.PNG)
+
+Let us discuss them more in detail now −
+
+* ### Task(T) :
+We may define the task T as the real-world problem to be solved. The problem can be In other words, it is called as the objective or problem statement, anything like finding best house price in a specific location or to find best marketing strategy etc. On the other hand, if we talk about machine learning, the definition of task is different because it is difficult to solve ML based tasks by conventional programming approach.
+
+A task T is said to be a ML based task when it is based on the process and the system must follow for operating on data points. The examples of ML based tasks are Classification, Regression, Structured annotation, Clustering, Transcription etc. These can otherwise be called as [machine learning algorithms](https://medium.com/towards-artificial-intelligence/machine-learning-algorithms-for-beginners-with-python-code-examples-ml-19c6afd60daa).
+
+* ### Experience (E) :
+Experience is the knowledge gained from data points provided to the algorithm or model. Once provided with the dataset, the model will run iteratively and will learn some inherent pattern. The learning thus acquired is called experience(E). Dataset means the inputs given to the machine learning model. Making an analogy with human learning, we can think of this situation as in which a human being is learning or gaining some experience from various attributes like situation, relationships etc. [Supervised learning](https://en.wikipedia.org/wiki/Supervised_learning), [unsupervised learning](https://en.wikipedia.org/wiki/Unsupervised_learning) and [reinforcement learning](https://en.wikipedia.org/wiki/Reinforcement_learning) are some ways to learn or gain experience. The experience gained by out ML model or algorithm will be used to solve the task T.
+
+### Performance (P) :
+An ML algorithm is supposed to perform task and gain experience with the passage of time. The measure which tells whether ML algorithm is performing as per expectation or not is its performance (P). P is basically a quantitative metric that tells how a model is performing the task, T, using its experience, E. There are many metrics that help to understand the [ML performance](https://towardsdatascience.com/metrics-to-evaluate-your-machine-learning-algorithm-f10ba6e38234), such as accuracy score, F1 score, confusion matrix, precision, recall, sensitivity etc. 
+
