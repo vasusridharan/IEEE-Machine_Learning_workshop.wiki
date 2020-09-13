@@ -4,3 +4,5 @@
 * When it started and what is the trending evolution?
 * What are the Machine Learning categories and subcategories?
 * What are the mostly used Machine Learning algorithms and how to implement them?
+
+We will be using Jupyter notebook to run the machine learning programs.
