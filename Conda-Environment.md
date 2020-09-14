@@ -58,7 +58,7 @@ Click _New_ option and select _Python_ option as shown.
 
 ![6](https://github.com/vasusridharan/IEEE/blob/Pictures/6.PNG)
 
-This is where we will write our ML programs.
+A new notebook will be opened. This is where we will write our ML programs.
 
 ## STEP 9:
 
