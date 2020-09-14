@@ -48,4 +48,22 @@ Once the download completes, the jupyter notebook with our required environment 
 
 ![4](https://github.com/vasusridharan/IEEE/blob/Pictures/4.PNG)
 
+## STEP 7:
+You should see the below page on your default browser opened.
 
+![5](https://github.com/vasusridharan/IEEE/blob/Pictures/5.PNG)
+
+## STEP 8:
+Click _New_ option and select _Python_ option as shown. 
+
+![6](https://github.com/vasusridharan/IEEE/blob/Pictures/6.PNG)
+
+This is where we will write our ML programs.
+
+## STEP 9:
+
+We can test our environment by writing a sample print("Welcome") statement and clicking _run_ option as shown. You should see the **Welcome** printed below the code branch.
+
+![7](https://github.com/vasusridharan/IEEE/blob/Pictures/7.PNG)
+
+Now you're ready for writing ML programs and running it on the environment.
