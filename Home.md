@@ -51,6 +51,8 @@ If the model is overfitting or underfitting, it cannot be represented well for t
 **5. Curse of [dimensionality](https://en.wikipedia.org/wiki/Curse_of_dimensionality):**
 Another challenge ML model faces is too many features of data points. This can be a real hindrance.
 
+Now you are ready to set up the environment required for running ML codes, which is explained in Tutorial 1-Conda Environment
+
 ## Further Reading
 * https://www.forbes.com/sites/bernardmarr/2016/02/19/a-short-history-of-machine-learning-every-manager-should-read/#15f4059615e7
 * https://www.interactions.com/blog/technology/machine-learning-important/
