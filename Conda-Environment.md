@@ -25,3 +25,7 @@ Register anaconda with default python version and click _Install_.
 ![next1](https://github.com/vasusridharan/IEEE/blob/Pictures/Next2.PNG)
 
 You should see a shortcut to the navigator icon in your Windows Start Menu.
+
+## STEP 3:
+Run the the navigator. A shortcut should be in your Windows Start Menu.
+
