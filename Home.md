@@ -36,19 +36,19 @@ An ML algorithm is supposed to perform task and gain experience with the passage
 
 Before going into machine learning algorithms, let us look at some challenges and points to remember while coding the ml algorithm.
 
-### 1. Quality of data − 
+**1. Quality of Data:** 
 Having good-quality data for ML algorithms is one of the biggest challenges. Use of low-quality data leads to the problems related to data preprocessing and feature extraction. This will ultimately result to poor results. One has to have a good quality and amount of inputs relating to the problem statement to be supplied as input to the ML model.
 
-### 2. Lack of specialist persons − 
+**2. Lack of specialist persons:**
 As ML technology is still in its infancy stage, availability of expert resources is a tough job.
 
-### 3. No clear objective for formulating business problems − 
+**3. No clear objective for formulating business problems:**
 Having no clear objective and well-defined goal for business problems is another key challenge for ML because this technology is not that mature yet. If we are not sure of what we are expecting as output for the machine learning model, it will be difficult to formulate it into a code.
 
-### 4. Issue of [overfitting](https://www.investopedia.com/terms/o/overfitting.asp) & [underfitting](https://www.datarobot.com/wiki/underfitting/) − 
+**4. Issue of [overfitting](https://www.investopedia.com/terms/o/overfitting.asp) & [underfitting](https://www.datarobot.com/wiki/underfitting/):**
 If the model is overfitting or underfitting, it cannot be represented well for the problem. This will be further covered while discussing about machine learning algorithms.
 
-### 5. Curse of [dimensionality](https://en.wikipedia.org/wiki/Curse_of_dimensionality) − 
+**5. Curse of [dimensionality](https://en.wikipedia.org/wiki/Curse_of_dimensionality):**
 Another challenge ML model faces is too many features of data points. This can be a real hindrance.
 
 ## Further Reading
