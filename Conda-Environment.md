@@ -28,4 +28,6 @@ You should see a shortcut to the navigator icon in your Windows Start Menu.
 
 ## STEP 3:
 Run the the navigator. A shortcut should be in your Windows Start Menu.
+The anaconda navigator should open like this.
+![1](https://github.com/vasusridharan/IEEE/blob/Pictures/1.PNG)
 
