@@ -43,4 +43,9 @@ Search [tensorflow](https://www.tensorflow.org/) and select all the options as s
 
 ![3](https://github.com/vasusridharan/IEEE/blob/Pictures/3.PNG)
 
+## STEP 6:
+Once the download completes, the jupyter notebook with our required environment is ready to open. Click the _launch_ option as shown.
+
+![4](https://github.com/vasusridharan/IEEE/blob/Pictures/4.PNG)
+
 
