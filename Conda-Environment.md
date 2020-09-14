@@ -1,0 +1,27 @@
+# Setting Up Anaconda Environment 
+
+Setting up Development Environment involves various steps. The steps mentioned below are performed on a Windows 10 computer.
+
+## STEP 1:
+Download the Anaconda Navigator from the arduino website [here](https://www.anaconda.com/products/individual). Choose the Windows Installer, for **64 Bit Graphical Installer** option shown below:
+![Installer](https://github.com/vasusridharan/IEEE/blob/Pictures/Installer.PNG)
+
+You should get a .exe file.
+An Navigator is an development environment for machine learning programs. The environment comes with variety of tools for writing machine learning programs, python tools, machine learning libraries, data visualization tool, image processing tool, data pipeline tool etc.,
+
+## STEP 2:
+Run the .exe file and click _agree_. 
+
+![Next](https://github.com/vasusridharan/IEEE/blob/Pictures/Next.PNG)
+
+![Agree](https://github.com/vasusridharan/IEEE/blob/Pictures/Agree.PNG)
+
+Place the home directory as :C drive.
+
+![next](https://github.com/vasusridharan/IEEE/blob/Pictures/Next1.PNG)
+
+Register anaconda with default python version and click _Install_.
+
+![next1](https://github.com/vasusridharan/IEEE/blob/Pictures/Next2.PNG)
+
+You should see a shortcut to the navigator icon in your Windows Start Menu.
