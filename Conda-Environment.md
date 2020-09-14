@@ -28,6 +28,10 @@ You should see a shortcut to the navigator icon in your Windows Start Menu.
 
 ## STEP 3:
 Run the the navigator. A shortcut should be in your Windows Start Menu.
-The anaconda navigator should open like this.
+The anaconda navigator should open like this. Click on the _Environment_ option.
 ![1](https://github.com/vasusridharan/IEEE/blob/Pictures/1.PNG)
+
+## STEP 4:
+Select _update index_ option. After completion of update, select the drop down menu as shown.
+![2](https://github.com/vasusridharan/IEEE/blob/Pictures/2.PNG)
 
