@@ -4,6 +4,7 @@ Setting up Development Environment involves various steps. The steps mentioned b
 
 ## STEP 1:
 Download the Anaconda Navigator from the arduino website [here](https://www.anaconda.com/products/individual). Choose the Windows Installer, for **64 Bit Graphical Installer** option shown below:
+
 ![Installer](https://github.com/vasusridharan/IEEE/blob/Pictures/Installer.PNG)
 
 You should get a .exe file.
@@ -29,9 +30,17 @@ You should see a shortcut to the navigator icon in your Windows Start Menu.
 ## STEP 3:
 Run the the navigator. A shortcut should be in your Windows Start Menu.
 The anaconda navigator should open like this. Click on the _Environment_ option.
+
 ![1](https://github.com/vasusridharan/IEEE/blob/Pictures/1.PNG)
 
 ## STEP 4:
-Select _update index_ option. After completion of update, select the drop down menu as shown.
+Select _update index_ option. After completion of update, select the drop down menu as shown and click _Not Installed_ option.
+
 ![2](https://github.com/vasusridharan/IEEE/blob/Pictures/2.PNG)
+
+## STEP 5:
+Search [tensorflow](https://www.tensorflow.org/) and select all the options as shown and click apply.
+
+![3](https://github.com/vasusridharan/IEEE/blob/Pictures/3.PNG)
+
 
