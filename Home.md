@@ -23,15 +23,36 @@ The following diagram represents a Machine Learning Model −
 
 Let us discuss them more in detail now −
 
-1. ### Task(T) :
+### 1. Task(T) :
 We may define the task T as the real-world problem to be solved. The problem can be In other words, it is called as the objective or problem statement, anything like finding best house price in a specific location or to find best marketing strategy etc. On the other hand, if we talk about machine learning, the definition of task is different because it is difficult to solve ML based tasks by conventional programming approach.
 
 A task T is said to be a ML based task when it is based on the process and the system must follow for operating on data points. The examples of ML based tasks are Classification, Regression, Structured annotation, Clustering, Transcription etc. These can otherwise be called as [machine learning algorithms](https://medium.com/towards-artificial-intelligence/machine-learning-algorithms-for-beginners-with-python-code-examples-ml-19c6afd60daa).
 
-2. ### Experience (E) :
+### 2. Experience (E) :
 Experience is the knowledge gained from data points provided to the algorithm or model. Once provided with the dataset, the model will run iteratively and will learn some inherent pattern. The learning thus acquired is called experience(E). Dataset means the inputs given to the machine learning model. Making an analogy with human learning, we can think of this situation as in which a human being is learning or gaining some experience from various attributes like situation, relationships etc. [Supervised learning](https://en.wikipedia.org/wiki/Supervised_learning), [unsupervised learning](https://en.wikipedia.org/wiki/Unsupervised_learning) and [reinforcement learning](https://en.wikipedia.org/wiki/Reinforcement_learning) are some ways to learn or gain experience. The experience gained by out ML model or algorithm will be used to solve the task T.
 
-3. ### Performance (P) :
+### 3. Performance (P) :
 An ML algorithm is supposed to perform task and gain experience with the passage of time. The measure which tells whether ML algorithm is performing as per expectation or not is its performance (P). P is basically a quantitative metric that tells how a model is performing the task, T, using its experience, E. There are many metrics that help to understand the [ML performance](https://towardsdatascience.com/metrics-to-evaluate-your-machine-learning-algorithm-f10ba6e38234), such as accuracy score, F1 score, confusion matrix, precision, recall, sensitivity etc. 
 
 Before going into machine learning algorithms, let us look at some challenges and points to remember while coding the ml algorithm.
+
+### 1. Quality of data − 
+Having good-quality data for ML algorithms is one of the biggest challenges. Use of low-quality data leads to the problems related to data preprocessing and feature extraction. This will ultimately result to poor results. One has to have a good quality and amount of inputs relating to the problem statement to be supplied as input to the ML model.
+
+### 2. Lack of specialist persons − 
+As ML technology is still in its infancy stage, availability of expert resources is a tough job.
+
+### 3. No clear objective for formulating business problems − 
+Having no clear objective and well-defined goal for business problems is another key challenge for ML because this technology is not that mature yet. If we are not sure of what we are expecting as output for the machine learning model, it will be difficult to formulate it into a code.
+
+### 4. Issue of [overfitting](https://www.investopedia.com/terms/o/overfitting.asp) & [underfitting](https://www.datarobot.com/wiki/underfitting/) − 
+If the model is overfitting or underfitting, it cannot be represented well for the problem. This will be further covered while discussing about machine learning algorithms.
+
+### 5. Curse of [dimensionality](https://en.wikipedia.org/wiki/Curse_of_dimensionality) − 
+Another challenge ML model faces is too many features of data points. This can be a real hindrance.
+
+## Further Reading
+* https://www.forbes.com/sites/bernardmarr/2016/02/19/a-short-history-of-machine-learning-every-manager-should-read/#15f4059615e7
+* https://www.interactions.com/blog/technology/machine-learning-important/
+* https://www.sas.com/en_us/insights/analytics/machine-learning.html
+* https://www.simplilearn.com/what-is-machine-learning-and-why-it-matters-article
