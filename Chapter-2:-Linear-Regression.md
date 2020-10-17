@@ -1,5 +1,5 @@
 ## Linear Regression
-**_Linear Regression_** is a machine learning algorithm based on [supervised learning](https://en.wikipedia.org/wiki/Supervised_learning#:~:text=Supervised%20learning%20is%20the%20machine,a%20set%20of%20training%20examples.), a technique used to analyze a linear relationship between input variables and a single output variable. A linear relationship means that the data points tend to follow a straight line. Simple linear regression involves only a single input variable. **Figure 1** shows a data set with a linear relationship.
+A regression problem is when the output variable is a real or continuous value. **_Linear Regression_** is a machine learning algorithm based on [supervised learning](https://en.wikipedia.org/wiki/Supervised_learning#:~:text=Supervised%20learning%20is%20the%20machine,a%20set%20of%20training%20examples.), a technique used to analyze a linear relationship between input variables and a single output variable. A linear relationship means that the data points tend to follow a straight line. Simple linear regression involves only a single input variable. **Figure 1** shows a data set with a linear relationship.
  
 ![2](https://github.com/vasusridharan/IEEE-Machine_Learning_workshop/blob/master/Tutorial2/2.png)
 
@@ -39,7 +39,26 @@ Linear regression is a good choice when there is a linear relationship between y
 
 We can still apply transformations to data so that it appears to be linear which is out of the scope of the tutorial. For example, you could apply a logarithm to exponential data to flatten it out. Then you can use linear regression on the transformed data. One method of transforming data in sklearn is explained in this [link](https://scikit-learn.org/stable/modules/generated/sklearn.compose.TransformedTargetRegressor.html).
 
-## Mathematical Explanation
+## Error Function
+Once we have a prediction, we need check its accuracy and closeness to actual value. A error function helps us do this. The error function compares all the predictions against their actual values and provides us with a single number that we can use to score the prediction function. 
+
+The error is how far away from the actual value our prediction is.
+
+![13](https://github.com/vasusridharan/IEEE-Machine_Learning_workshop/blob/master/Tutorial2/13.png)
+
+Squaring this value gives us a useful expression for the general error distance. We will use the Mean Squared Error (MSE) function i.e square of error value as our error function. This function finds the average squared error value for all of our data points.
+
+![14](https://github.com/vasusridharan/IEEE-Machine_Learning_workshop/blob/master/Tutorial2/14.png)
+
+## Methods to Optimize Error Function
+
+### Method 1: Ordinary Least Square
+Ordinary least squares is a common method for minimizing the cost function. In this method, we treat the data as one big matrix and use linear algebra to estimate the optimal values of the coefficients in our linear equation.More information about ordinary least square method is explained in this [link](https://www.geeksforgeeks.org/ordinary-least-squares-ols-using-statsmodels/)
+
+### Method 2: Gradient Descent
+[Gradient descent](https://www.geeksforgeeks.org/gradient-descent-in-linear-regression/) is an iterative method of guessing the coefficients of our linear equation in order to minimize the cost function. The name comes from the concept of gradients in calculus. Basically this method will slightly move the values of the coefficients and monitor whether the cost decreases or not. If the cost keeps increasing over several iterations, we stop because we've probably hit the minimum already. The number of iterations and tolerance before stopping can both be chosen to fine tune the method.
+
+## Mathematical Explanation of regression model
 Suppose we are given a dataset
 
 ![5](https://github.com/vasusridharan/IEEE-Machine_Learning_workshop/blob/master/Tutorial2/5.jpg)
@@ -64,3 +83,6 @@ Iteration 1 : In the start, a0 and a1 values are randomly choosen. Let us suppos
 
 Iteration 2 : Now, similar to iteration no. 1 performed above we will again calculate error and update aj values using error function.
 We will keep on iterating until error function doesn’t reduce further. At that point, model achieves best a values. Using these a values in the model hypothesis will give the best prediction results.
+
+## Code
+The linear regression implement code can be found here-[https://github.com/vasusridharan/IEEE-Machine_Learning_workshop/blob/master/Linear_Regression_Code/linear_regression.ipynb](code) , we analyze a data set with a linear relationship. We split the data into a training set to train our model and a testing set to test its accuracy. You may have guessed that the model used is based on linear regression. We also display a nice plot of the data with a line of best fit.
