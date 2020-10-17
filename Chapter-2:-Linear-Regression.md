@@ -2,6 +2,8 @@
 A regression problem is when the output variable is a real or continuous value. **_Linear Regression_** is a machine learning algorithm based on [supervised learning](https://en.wikipedia.org/wiki/Supervised_learning#:~:text=Supervised%20learning%20is%20the%20machine,a%20set%20of%20training%20examples.), a technique used to analyze a linear relationship between input variables and a single output variable. A linear relationship means that the data points tend to follow a straight line. Simple linear regression involves only a single input variable. **Figure 1** shows a data set with a linear relationship.
  
 ![2](https://github.com/vasusridharan/IEEE-Machine_Learning_workshop/blob/master/Tutorial2/2.png)
+***
+
 
 **Fig 1**. A sample data set with a linear relationship.
 
@@ -86,3 +88,6 @@ We will keep on iterating until error function doesn’t reduce further. At that
 
 ## Code
 The linear regression implement code can be found here-[code](https://github.com/vasusridharan/IEEE-Machine_Learning_workshop/blob/master/Linear_Regression_Code/linear_regression.ipynb) , we analyze a data set with a linear relationship. We split the data into a training set to train our model and a testing set to test its accuracy. You may have guessed that the model used is based on linear regression. We also display a nice plot of the data with a line of best fit.
+
+## Conclusion
+In this module, we learned about linear regression. This technique helps us model data with linear relationships. Linear relationships are fairly simple but still show up in a lot of data sets so this is a good technique to know. Learning about linear regression is a good first step towards learning more complicated analysis techniques. We will build on a lot of the concepts covered here in later modules.
