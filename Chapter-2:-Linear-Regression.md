@@ -2,12 +2,10 @@
 A regression problem is when the output variable is a real or continuous value. **_Linear Regression_** is a machine learning algorithm based on [supervised learning](https://en.wikipedia.org/wiki/Supervised_learning#:~:text=Supervised%20learning%20is%20the%20machine,a%20set%20of%20training%20examples.), a technique used to analyze a linear relationship between input variables and a single output variable. A linear relationship means that the data points tend to follow a straight line. Simple linear regression involves only a single input variable. **Figure 1** shows a data set with a linear relationship.
  
 ![2](https://github.com/vasusridharan/IEEE-Machine_Learning_workshop/blob/master/Tutorial2/2.png)
-***
-
 
 **Fig 1**. A sample data set with a linear relationship.
 
-Linear Regression performs a **regression task**. Regression models a target prediction value based on independent variables. It is mostly used for finding out the relationship between variables and forecasting. Different regression models differ based on – the kind of relationship between dependent and independent variables, they are considering and the number of independent variables being used.
+Linear Regression performs a **_regression task_**. Regression models a target prediction value based on independent variables. It is mostly used for finding out the relationship between variables and forecasting. Different regression models differ based on – the kind of relationship between dependent and independent variables, they are considering and the number of independent variables being used.
 This tutorial is going to demonstrate how to use the various Python libraries to implement linear regression on a given dataset. We will demonstrate a binary linear model as this will be easier to visualize.
 
 Our goal is to find the line that best models the path of the data points called a line of best fit. The equation below, is an example of a linear equation.
@@ -33,7 +31,7 @@ _Fig. 2_ shows the data set we use in _Fig. 1 _with a line of best fit through i
 **Fig. 2** The data set from Fig. 1 with a line of best fit
 
 ## Use Cases
-Linear regression is a good choice when there is a linear relationship between your independent and dependent variables and you are trying to predict continuous values _Fig.1_. It is not a good choice when the relationship between independent and dependent variables is more complicated or when outputs are discrete values. For example, Figure 3 shows a data set that does not have a linear relationship so linear regression would not be a good choice.
+Linear regression is a good choice when there is a _linear relationship between your independent and dependent variables_ and you are trying to predict continuous values _Fig.1_. It is not a good choice when the relationship between independent and dependent variables is more complicated or when outputs are discrete values. For example, Figure 3 shows a data set that does not have a linear relationship so linear regression would not be a good choice.
 
 ![12](https://github.com/vasusridharan/IEEE-Machine_Learning_workshop/blob/master/Tutorial2/12.png)
 
@@ -42,7 +40,7 @@ Linear regression is a good choice when there is a linear relationship between y
 We can still apply transformations to data so that it appears to be linear which is out of the scope of the tutorial. For example, you could apply a logarithm to exponential data to flatten it out. Then you can use linear regression on the transformed data. One method of transforming data in sklearn is explained in this [link](https://scikit-learn.org/stable/modules/generated/sklearn.compose.TransformedTargetRegressor.html).
 
 ## Error Function
-Once we have a prediction, we need check its accuracy and closeness to actual value. A error function helps us do this. The error function compares all the predictions against their actual values and provides us with a single number that we can use to score the prediction function. 
+Once we have a prediction, we need check its accuracy and closeness to actual value. A _**error function**_ helps us do this. The error function compares all the predictions against their actual values and provides us with a single number that we can use to score the prediction function. 
 
 The error is how far away from the actual value our prediction is.
 
@@ -55,10 +53,10 @@ Squaring this value gives us a useful expression for the general error distance.
 ## Methods to Optimize Error Function
 
 ### Method 1: Ordinary Least Square
-Ordinary least squares is a common method for minimizing the cost function. In this method, we treat the data as one big matrix and use linear algebra to estimate the optimal values of the coefficients in our linear equation.More information about ordinary least square method is explained in this [link](https://www.geeksforgeeks.org/ordinary-least-squares-ols-using-statsmodels/)
+_**Ordinary least squares**_ is a common method for minimizing the cost function. In this method, we treat the data as one big matrix and use linear algebra to estimate the optimal values of the coefficients in our linear equation.More information about ordinary least square method is explained in this [link](https://www.geeksforgeeks.org/ordinary-least-squares-ols-using-statsmodels/)
 
 ### Method 2: Gradient Descent
-[Gradient descent](https://www.geeksforgeeks.org/gradient-descent-in-linear-regression/) is an iterative method of guessing the coefficients of our linear equation in order to minimize the cost function. The name comes from the concept of gradients in calculus. Basically this method will slightly move the values of the coefficients and monitor whether the cost decreases or not. If the cost keeps increasing over several iterations, we stop because we've probably hit the minimum already. The number of iterations and tolerance before stopping can both be chosen to fine tune the method.
+[_**Gradient descent**_](https://www.geeksforgeeks.org/gradient-descent-in-linear-regression/) is an iterative method of guessing the coefficients of our linear equation in order to minimize the cost function. The name comes from the concept of gradients in calculus. Basically this method will slightly move the values of the coefficients and monitor whether the cost decreases or not. If the cost keeps increasing over several iterations, we stop because we've probably hit the minimum already. The number of iterations and tolerance before stopping can both be chosen to fine tune the method.
 
 ## Mathematical Explanation of regression model
 Suppose we are given a dataset
